@@ -1,0 +1,164 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: 'Poppins', sans-serif;
+}
+
+nav {
+	background-color: #1E3A8A;
+	padding: 35px 60px;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+nav .logo a {
+	text-decoration: none;
+	color: white;
+	font-size: 35px;
+	font-weight: 600;
+}
+
+nav ul {
+	display: flex;
+	align-items: center;
+	list-style: none;
+	padding: 10px;
+}
+
+nav li {
+	margin-left: 10px;
+}
+
+nav li a {
+	text-decoration: none;
+	color: white;
+	font-size: 18px;
+	font-weight: 500;
+	padding: 8px 15px;
+	border-radius: 5px;
+	transition: 0.3s;
+}
+
+nav li a:hover {
+	background-color: #2563EB;
+	color: white;
+}
+
+body {
+	background-color: #f8f9fa;
+	height: 200vh;
+	font-family: 'Poppins', sans-serif;
+	color: #333;
+	line-height: 1.7;
+	font-size: 16px;
+}
+
+aside {
+	width: 200px;
+    padding: 15px;
+    color: white;
+	height: 200vh;
+}
+
+.esquerda{
+      float: left;
+      background-color: #1E90FF;
+}
+
+.direita {
+      float: right;
+      background-color: #1E90FF;
+}
+h1{
+	font-size: 2rem;
+	color: #0a3d91;
+	text-align: center;
+	margin-bottom: 1rem;
+	letter-spacing: 0.5px;
+}
+
+h2 {
+	font-size: 1.3rem;
+	color: #1a4fa3;
+	margin-top: 2rem;
+	margin-bottom: 1rem;
+	border-left: 5px solid #1a4fa3;
+	padding-left: 10px;
+}
+
+p {
+	font-size: 20px;
+	text-align: justify;
+	margin-bottom: 1.2rem;
+}
+img{
+	margin-right: 100px;
+	margin-left: 350px;
+}
+
+section {
+  margin-bottom: 3rem;
+}
+
+.cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+      padding: 3rem 2rem;
+}
+
+.card {
+      background: white;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      transition: transform 0.2s ease;
+}
+
+.card  h3{
+	color: #1E90FF;
+}
+
+.botao {
+	position: fixed;
+	bottom: 20px;
+	right: 20px;
+	background-color: #1E3A8A; 
+	padding: 12px 20px;
+	border: none;
+	border-radius: 10px;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	transition: all 0.3s ease;
+	z-index: 1000;
+}
+
+.botao a{
+	text-decoration: none;
+	color: white;
+}
+
+.botao:hover {
+	background-color: #2563EB;
+}
+.titu{
+  border: none;
+  height: 3px;
+  width: 60px;
+  margin: 0.5rem auto 2rem;
+  background-color: #0a3d91;
+  border-radius: 3px;
+}
+
+.testu {
+  border: none;
+  height: 3px;
+  background: linear-gradient(to right, #0a3d91, #0078ff);
+  border-radius: 5px;
+  margin: 2rem auto;
+  width: 900px;
+}
